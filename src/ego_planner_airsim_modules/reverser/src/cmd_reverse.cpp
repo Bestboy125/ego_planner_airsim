@@ -5,11 +5,7 @@
 #include <std_msgs/Int32.h>
 #include <tf/tf.h>
 #include <quadrotor_msgs/PositionCommand.h>
-#include "airsim_ros_pkgs/VelCmd.h"
-#include "airsim_ros_pkgs/PoseCmd.h"
-#include "airsim_ros_pkgs/Takeoff.h"
-#include "airsim_ros_pkgs/Land.h"
-#include "airsim_ros_pkgs/GPSYaw.h"
+#include <airsim_ros_pkgs/VelCmd.h>
 
 #include <cmath>
 

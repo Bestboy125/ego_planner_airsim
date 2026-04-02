@@ -16,6 +16,12 @@ find_package(catkin REQUIRED COMPONENTS
   image_transport
 )
 
+catkin_package(
+  CATKIN_DEPENDS
+    roscpp rospy std_msgs sensor_msgs geometry_msgs nav_msgs tf tf2
+    quadrotor_msgs airsim_ros_pkgs cv_bridge image_transport
+)
+
 include_directories(include ${catkin_INCLUDE_DIRS})
 
 add_executable(odom_reverse src/odom_reverse.cpp)
